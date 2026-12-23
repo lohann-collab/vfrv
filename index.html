@@ -974,7 +974,7 @@ async function refresh() {
   await loadPublic();
   ({ user: me } = await api("/api/me"));
   if (!me) { showPortal(false); return; }
-  if (site.maintenance && !me.admin) { showPortal(false); $("#maintenanceScreen").hidden = false; return; }
+  if (site.maintenance && !me.admin) { showPortal(false); $("#maintenanceScreen").true = false; return; }
   data = await api("/api/overview");
   renderMember();
   await renderPage();
